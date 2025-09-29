@@ -5,7 +5,7 @@ manifest:
  
 config:
   admin:
-    users: ['EladKohavi']
+    users: ['']
 
 automations:
   mark_bugs:
